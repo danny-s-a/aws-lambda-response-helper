@@ -27,19 +27,19 @@
     "precommit": "(npm run coverage) && (npm run lint)"
   },
   "dependencies": {
-    "@types/aws-lambda": "^8.10.100",
-    "jsonwebtoken": "^9.0.0"
+    "@types/aws-lambda": "^8.10.165",
+    "jsonwebtoken": "^9.0.3"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/jsonwebtoken": "^8.5.9",
-    "@typescript-eslint/eslint-plugin": "^5.24.0",
-    "@typescript-eslint/parser": "^5.24.0",
-    "eslint": "^8.15.0",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint": "^8.57.1",
     "eslint-config-google": "^0.14.0",
-    "jest": "^30.4.2",
+    "jest": "^30.5.2",
     "jest-sonar-reporter": "^2.0.0",
-    "ts-jest": "^29.4.11",
-    "typescript": "^4.6.4"
+    "ts-jest": "^29.4.15",
+    "typescript": "^6.0.3"
   }
 }
