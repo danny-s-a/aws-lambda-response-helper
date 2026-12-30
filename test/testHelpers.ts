@@ -29,7 +29,7 @@ export const getToken = (user = testUserEmail, tokenUserKey = 'email') => jwt.si
 export function getMockEvent(params: IMockEventParams = {
     method: HTTPMethod.GET,
     authToken: getToken(),
-    requestTimeEpoch: new Date().getTime()
+    requestTimeEpoch: Date.now()
 }): APIGatewayProxyEvent {
     return {
         body: JSON.stringify(params.body),
